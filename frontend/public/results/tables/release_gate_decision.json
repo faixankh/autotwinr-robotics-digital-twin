@@ -1,0 +1,14 @@
+{
+  "decision": "approved-for-shadow-autonomy-evaluation",
+  "required_success_rate": 0.86,
+  "observed_success_rate": 0.8611,
+  "max_collision_rate_per_mission": 0.6,
+  "observed_collision_rate_per_mission": 0.3778,
+  "min_confidence": 0.62,
+  "observed_mean_confidence": 0.6471,
+  "limitations": [
+    "synthetic deterministic simulator",
+    "no hardware-in-the-loop validation",
+    "camera semantics approximated by confidence model"
+  ]
+}

@@ -1,0 +1,243 @@
+{"t": 0.0, "topic": "/autotwinr/pose", "payload": {"x": 0.015, "y": 0.001, "theta": 0.0}}
+{"t": 0.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5208}}
+{"t": 0.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0199}}
+{"t": 0.2, "topic": "/autotwinr/pose", "payload": {"x": 0.165, "y": 0.195, "theta": 0.05}}
+{"t": 0.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.541}}
+{"t": 0.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0108}}
+{"t": 0.4, "topic": "/autotwinr/pose", "payload": {"x": 0.308, "y": 0.375, "theta": 0.1}}
+{"t": 0.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5456}}
+{"t": 0.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0139}}
+{"t": 0.6, "topic": "/autotwinr/pose", "payload": {"x": 0.462, "y": 0.558, "theta": 0.149}}
+{"t": 0.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5296}}
+{"t": 0.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9878}}
+{"t": 0.8, "topic": "/autotwinr/pose", "payload": {"x": 0.609, "y": 0.719, "theta": 0.199}}
+{"t": 0.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5339}}
+{"t": 0.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0038}}
+{"t": 1.0, "topic": "/autotwinr/pose", "payload": {"x": 0.751, "y": 0.894, "theta": 0.247}}
+{"t": 1.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5306}}
+{"t": 1.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9641}}
+{"t": 1.2, "topic": "/autotwinr/pose", "payload": {"x": 0.915, "y": 1.042, "theta": 0.296}}
+{"t": 1.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5187}}
+{"t": 1.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0187}}
+{"t": 1.4, "topic": "/autotwinr/pose", "payload": {"x": 1.066, "y": 1.2, "theta": 0.343}}
+{"t": 1.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5349}}
+{"t": 1.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9999}}
+{"t": 1.6, "topic": "/autotwinr/pose", "payload": {"x": 1.207, "y": 1.337, "theta": 0.389}}
+{"t": 1.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5227}}
+{"t": 1.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9916}}
+{"t": 1.8, "topic": "/autotwinr/pose", "payload": {"x": 1.356, "y": 1.476, "theta": 0.435}}
+{"t": 1.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5178}}
+{"t": 1.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.023}}
+{"t": 2.0, "topic": "/autotwinr/pose", "payload": {"x": 1.512, "y": 1.589, "theta": 0.479}}
+{"t": 2.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5377}}
+{"t": 2.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9937}}
+{"t": 2.2, "topic": "/autotwinr/pose", "payload": {"x": 1.661, "y": 1.683, "theta": 0.523}}
+{"t": 2.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5308}}
+{"t": 2.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9769}}
+{"t": 2.4, "topic": "/autotwinr/pose", "payload": {"x": 1.8, "y": 1.785, "theta": 0.565}}
+{"t": 2.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5132}}
+{"t": 2.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9779}}
+{"t": 2.6, "topic": "/autotwinr/pose", "payload": {"x": 1.962, "y": 1.87, "theta": 0.605}}
+{"t": 2.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5143}}
+{"t": 2.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9729}}
+{"t": 2.8, "topic": "/autotwinr/pose", "payload": {"x": 2.11, "y": 1.922, "theta": 0.644}}
+{"t": 2.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5273}}
+{"t": 2.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0183}}
+{"t": 3.0, "topic": "/autotwinr/pose", "payload": {"x": 2.269, "y": 1.963, "theta": 0.682}}
+{"t": 3.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5061}}
+{"t": 3.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9409}}
+{"t": 3.2, "topic": "/autotwinr/pose", "payload": {"x": 2.409, "y": 1.99, "theta": 0.717}}
+{"t": 3.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5207}}
+{"t": 3.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9703}}
+{"t": 3.4, "topic": "/autotwinr/pose", "payload": {"x": 2.56, "y": 2.016, "theta": 0.751}}
+{"t": 3.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5039}}
+{"t": 3.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9887}}
+{"t": 3.6, "topic": "/autotwinr/pose", "payload": {"x": 2.7, "y": 2.011, "theta": 0.783}}
+{"t": 3.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5247}}
+{"t": 3.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9471}}
+{"t": 3.6, "topic": "/autotwinr/recovery/event", "payload": {"action": "sensor_fallback", "reason": "multi_sensor_stress"}}
+{"t": 3.8, "topic": "/autotwinr/pose", "payload": {"x": 2.869, "y": 1.995, "theta": 0.813}}
+{"t": 3.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5144}}
+{"t": 3.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0132}}
+{"t": 4.0, "topic": "/autotwinr/pose", "payload": {"x": 3.001, "y": 1.954, "theta": 0.841}}
+{"t": 4.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5157}}
+{"t": 4.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9677}}
+{"t": 4.2, "topic": "/autotwinr/pose", "payload": {"x": 3.156, "y": 1.89, "theta": 0.867}}
+{"t": 4.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5142}}
+{"t": 4.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0264}}
+{"t": 4.4, "topic": "/autotwinr/pose", "payload": {"x": 3.309, "y": 1.838, "theta": 0.891}}
+{"t": 4.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.504}}
+{"t": 4.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.966}}
+{"t": 4.6, "topic": "/autotwinr/pose", "payload": {"x": 3.455, "y": 1.738, "theta": 0.913}}
+{"t": 4.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5188}}
+{"t": 4.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9658}}
+{"t": 4.8, "topic": "/autotwinr/pose", "payload": {"x": 3.61, "y": 1.656, "theta": 0.932}}
+{"t": 4.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5016}}
+{"t": 4.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9985}}
+{"t": 5.0, "topic": "/autotwinr/pose", "payload": {"x": 3.765, "y": 1.533, "theta": 0.949}}
+{"t": 5.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4955}}
+{"t": 5.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9778}}
+{"t": 5.2, "topic": "/autotwinr/pose", "payload": {"x": 3.909, "y": 1.42, "theta": 0.964}}
+{"t": 5.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4991}}
+{"t": 5.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.952}}
+{"t": 5.4, "topic": "/autotwinr/pose", "payload": {"x": 4.064, "y": 1.277, "theta": 0.976}}
+{"t": 5.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4958}}
+{"t": 5.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0003}}
+{"t": 5.6, "topic": "/autotwinr/pose", "payload": {"x": 4.21, "y": 1.123, "theta": 0.985}}
+{"t": 5.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4997}}
+{"t": 5.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0139}}
+{"t": 5.8, "topic": "/autotwinr/pose", "payload": {"x": 4.367, "y": 0.977, "theta": 0.993}}
+{"t": 5.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4901}}
+{"t": 5.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0254}}
+{"t": 6.0, "topic": "/autotwinr/pose", "payload": {"x": 4.509, "y": 0.811, "theta": 0.997}}
+{"t": 6.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4912}}
+{"t": 6.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.003}}
+{"t": 6.2, "topic": "/autotwinr/pose", "payload": {"x": 4.662, "y": 0.654, "theta": 1.0}}
+{"t": 6.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5074}}
+{"t": 6.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0238}}
+{"t": 6.4, "topic": "/autotwinr/pose", "payload": {"x": 4.806, "y": 0.475, "theta": 1.0}}
+{"t": 6.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4897}}
+{"t": 6.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9777}}
+{"t": 6.6, "topic": "/autotwinr/pose", "payload": {"x": 4.967, "y": 0.291, "theta": 0.997}}
+{"t": 6.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4898}}
+{"t": 6.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9996}}
+{"t": 6.8, "topic": "/autotwinr/pose", "payload": {"x": 5.119, "y": 0.119, "theta": 0.992}}
+{"t": 6.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.5096}}
+{"t": 6.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9914}}
+{"t": 7.0, "topic": "/autotwinr/pose", "payload": {"x": 5.252, "y": -0.08, "theta": 0.984}}
+{"t": 7.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4855}}
+{"t": 7.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9903}}
+{"t": 7.2, "topic": "/autotwinr/pose", "payload": {"x": 5.414, "y": -0.249, "theta": 0.974}}
+{"t": 7.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4908}}
+{"t": 7.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0152}}
+{"t": 7.4, "topic": "/autotwinr/pose", "payload": {"x": 5.557, "y": -0.44, "theta": 0.961}}
+{"t": 7.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.485}}
+{"t": 7.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9889}}
+{"t": 7.6, "topic": "/autotwinr/pose", "payload": {"x": 5.717, "y": -0.612, "theta": 0.946}}
+{"t": 7.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.499}}
+{"t": 7.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9947}}
+{"t": 7.8, "topic": "/autotwinr/pose", "payload": {"x": 5.863, "y": -0.784, "theta": 0.929}}
+{"t": 7.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4802}}
+{"t": 7.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9668}}
+{"t": 8.0, "topic": "/autotwinr/pose", "payload": {"x": 6.01, "y": -0.948, "theta": 0.909}}
+{"t": 8.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4961}}
+{"t": 8.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9437}}
+{"t": 8.2, "topic": "/autotwinr/pose", "payload": {"x": 6.158, "y": -1.102, "theta": 0.887}}
+{"t": 8.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4845}}
+{"t": 8.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0259}}
+{"t": 8.4, "topic": "/autotwinr/pose", "payload": {"x": 6.311, "y": -1.251, "theta": 0.863}}
+{"t": 8.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4951}}
+{"t": 8.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9921}}
+{"t": 8.4, "topic": "/autotwinr/recovery/event", "payload": {"action": "global_replan", "reason": "multi_sensor_stress"}}
+{"t": 8.6, "topic": "/autotwinr/pose", "payload": {"x": 6.465, "y": -1.381, "theta": 0.837}}
+{"t": 8.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.483}}
+{"t": 8.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9615}}
+{"t": 8.8, "topic": "/autotwinr/pose", "payload": {"x": 6.62, "y": -1.506, "theta": 0.808}}
+{"t": 8.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4835}}
+{"t": 8.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0111}}
+{"t": 9.0, "topic": "/autotwinr/pose", "payload": {"x": 6.77, "y": -1.607, "theta": 0.778}}
+{"t": 9.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4962}}
+{"t": 9.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9992}}
+{"t": 9.2, "topic": "/autotwinr/pose", "payload": {"x": 6.904, "y": -1.72, "theta": 0.746}}
+{"t": 9.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4842}}
+{"t": 9.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0333}}
+{"t": 9.4, "topic": "/autotwinr/pose", "payload": {"x": 7.053, "y": -1.806, "theta": 0.711}}
+{"t": 9.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4763}}
+{"t": 9.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0162}}
+{"t": 9.6, "topic": "/autotwinr/pose", "payload": {"x": 7.202, "y": -1.877, "theta": 0.675}}
+{"t": 9.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4822}}
+{"t": 9.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0036}}
+{"t": 9.8, "topic": "/autotwinr/pose", "payload": {"x": 7.364, "y": -1.93, "theta": 0.638}}
+{"t": 9.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4792}}
+{"t": 9.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9824}}
+{"t": 10.0, "topic": "/autotwinr/pose", "payload": {"x": 7.508, "y": -1.969, "theta": 0.598}}
+{"t": 10.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4952}}
+{"t": 10.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.959}}
+{"t": 10.2, "topic": "/autotwinr/pose", "payload": {"x": 7.668, "y": -1.98, "theta": 0.558}}
+{"t": 10.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4679}}
+{"t": 10.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9685}}
+{"t": 10.4, "topic": "/autotwinr/pose", "payload": {"x": 7.807, "y": -1.985, "theta": 0.516}}
+{"t": 10.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4708}}
+{"t": 10.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9494}}
+{"t": 10.6, "topic": "/autotwinr/pose", "payload": {"x": 7.954, "y": -1.979, "theta": 0.472}}
+{"t": 10.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.485}}
+{"t": 10.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0239}}
+{"t": 10.8, "topic": "/autotwinr/pose", "payload": {"x": 8.104, "y": -1.955, "theta": 0.427}}
+{"t": 10.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4771}}
+{"t": 10.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0234}}
+{"t": 11.0, "topic": "/autotwinr/pose", "payload": {"x": 8.26, "y": -1.904, "theta": 0.382}}
+{"t": 11.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4901}}
+{"t": 11.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.022}}
+{"t": 11.2, "topic": "/autotwinr/pose", "payload": {"x": 8.409, "y": -1.84, "theta": 0.335}}
+{"t": 11.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4735}}
+{"t": 11.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9426}}
+{"t": 11.4, "topic": "/autotwinr/pose", "payload": {"x": 8.567, "y": -1.779, "theta": 0.287}}
+{"t": 11.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4629}}
+{"t": 11.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9666}}
+{"t": 11.6, "topic": "/autotwinr/pose", "payload": {"x": 8.712, "y": -1.681, "theta": 0.239}}
+{"t": 11.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4888}}
+{"t": 11.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.007}}
+{"t": 11.8, "topic": "/autotwinr/pose", "payload": {"x": 8.852, "y": -1.59, "theta": 0.19}}
+{"t": 11.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4838}}
+{"t": 11.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.013}}
+{"t": 12.0, "topic": "/autotwinr/pose", "payload": {"x": 9.006, "y": -1.474, "theta": 0.141}}
+{"t": 12.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4734}}
+{"t": 12.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0012}}
+{"t": 12.0, "topic": "/autotwinr/recovery/event", "payload": {"action": "sensor_fallback", "reason": "multi_sensor_stress"}}
+{"t": 12.2, "topic": "/autotwinr/pose", "payload": {"x": 9.154, "y": -1.327, "theta": 0.091}}
+{"t": 12.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4609}}
+{"t": 12.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9669}}
+{"t": 12.4, "topic": "/autotwinr/pose", "payload": {"x": 9.307, "y": -1.203, "theta": 0.042}}
+{"t": 12.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4759}}
+{"t": 12.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0142}}
+{"t": 12.6, "topic": "/autotwinr/pose", "payload": {"x": 9.466, "y": -1.05, "theta": -0.008}}
+{"t": 12.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.462}}
+{"t": 12.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9956}}
+{"t": 12.8, "topic": "/autotwinr/pose", "payload": {"x": 9.605, "y": -0.896, "theta": -0.058}}
+{"t": 12.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4709}}
+{"t": 12.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9562}}
+{"t": 13.0, "topic": "/autotwinr/pose", "payload": {"x": 9.769, "y": -0.72, "theta": -0.108}}
+{"t": 13.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4786}}
+{"t": 13.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0085}}
+{"t": 13.2, "topic": "/autotwinr/pose", "payload": {"x": 9.907, "y": -0.551, "theta": -0.158}}
+{"t": 13.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4745}}
+{"t": 13.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9484}}
+{"t": 13.4, "topic": "/autotwinr/pose", "payload": {"x": 10.069, "y": -0.372, "theta": -0.207}}
+{"t": 13.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4812}}
+{"t": 13.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9789}}
+{"t": 13.6, "topic": "/autotwinr/pose", "payload": {"x": 10.211, "y": -0.202, "theta": -0.256}}
+{"t": 13.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4678}}
+{"t": 13.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9406}}
+{"t": 13.8, "topic": "/autotwinr/pose", "payload": {"x": 10.354, "y": -0.006, "theta": -0.304}}
+{"t": 13.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4708}}
+{"t": 13.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9864}}
+{"t": 14.0, "topic": "/autotwinr/pose", "payload": {"x": 10.512, "y": 0.178, "theta": -0.351}}
+{"t": 14.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4547}}
+{"t": 14.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9732}}
+{"t": 14.2, "topic": "/autotwinr/pose", "payload": {"x": 10.668, "y": 0.346, "theta": -0.397}}
+{"t": 14.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4665}}
+{"t": 14.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.977}}
+{"t": 14.4, "topic": "/autotwinr/pose", "payload": {"x": 10.809, "y": 0.533, "theta": -0.443}}
+{"t": 14.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4549}}
+{"t": 14.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9883}}
+{"t": 14.6, "topic": "/autotwinr/pose", "payload": {"x": 10.952, "y": 0.709, "theta": -0.487}}
+{"t": 14.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4468}}
+{"t": 14.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0179}}
+{"t": 14.8, "topic": "/autotwinr/pose", "payload": {"x": 11.116, "y": 0.867, "theta": -0.53}}
+{"t": 14.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4533}}
+{"t": 14.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9662}}
+{"t": 15.0, "topic": "/autotwinr/pose", "payload": {"x": 11.254, "y": 1.027, "theta": -0.572}}
+{"t": 15.0, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4692}}
+{"t": 15.0, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9998}}
+{"t": 15.2, "topic": "/autotwinr/pose", "payload": {"x": 11.403, "y": 1.184, "theta": -0.612}}
+{"t": 15.2, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4564}}
+{"t": 15.2, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9678}}
+{"t": 15.4, "topic": "/autotwinr/pose", "payload": {"x": 11.564, "y": 1.318, "theta": -0.651}}
+{"t": 15.4, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4712}}
+{"t": 15.4, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0188}}
+{"t": 15.6, "topic": "/autotwinr/pose", "payload": {"x": 11.719, "y": 1.452, "theta": -0.688}}
+{"t": 15.6, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4565}}
+{"t": 15.6, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 1.0353}}
+{"t": 15.8, "topic": "/autotwinr/pose", "payload": {"x": 11.866, "y": 1.57, "theta": -0.723}}
+{"t": 15.8, "topic": "/autotwinr/safety/confidence", "payload": {"score": 0.4589}}
+{"t": 15.8, "topic": "/autotwinr/localization/error", "payload": {"rmse_m": 0.9399}}

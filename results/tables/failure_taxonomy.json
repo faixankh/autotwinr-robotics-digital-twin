@@ -1,0 +1,6 @@
+{
+  "none": 2373,
+  "planner_timeout_or_recovery_failure": 812,
+  "localization_divergence": 236,
+  "collision_or_near_collision": 79
+}

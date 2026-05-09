@@ -1,0 +1,7 @@
+release_gate:
+  min_success_rate: 0.86
+  max_collision_rate_per_mission: 0.60
+  min_mean_confidence: 0.62
+  max_localization_error_m: 1.40
+  require_failure_taxonomy: true
+  require_rosbag_traces: true

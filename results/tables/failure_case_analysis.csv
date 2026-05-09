@@ -1,0 +1,6 @@
+failure_type,count,recommended_action
+collision_near_dynamic_obstacle,6,increase local obstacle margin and dynamic tracking frequency
+recovery_exhausted,5,increase recovery budget only after replay validation
+localization_divergence,7,activate robust fusion and lower autonomy confidence gate
+planner_timeout,2,switch planner fallback or reduce graph resolution
+sensor_blackout,5,controlled stop and request operator review

@@ -1,0 +1,65 @@
+{
+  "nominal": {
+    "lidar": 0.99,
+    "camera": 0.98,
+    "imu": 0.98,
+    "depth": 0.97,
+    "noise": 0.02,
+    "dropout": 0.0,
+    "severity": 0.02
+  },
+  "lidar_dropout": {
+    "lidar": 0.58,
+    "camera": 0.96,
+    "imu": 0.95,
+    "depth": 0.94,
+    "noise": 0.08,
+    "dropout": 0.24,
+    "severity": 0.32
+  },
+  "camera_blur_low_light": {
+    "lidar": 0.92,
+    "camera": 0.47,
+    "imu": 0.95,
+    "depth": 0.88,
+    "noise": 0.09,
+    "dropout": 0.12,
+    "severity": 0.38
+  },
+  "imu_bias_drift": {
+    "lidar": 0.93,
+    "camera": 0.9,
+    "imu": 0.48,
+    "depth": 0.88,
+    "noise": 0.12,
+    "dropout": 0.08,
+    "severity": 0.42
+  },
+  "depth_noise": {
+    "lidar": 0.86,
+    "camera": 0.9,
+    "imu": 0.91,
+    "depth": 0.44,
+    "noise": 0.14,
+    "dropout": 0.1,
+    "severity": 0.4
+  },
+  "multi_sensor_stress": {
+    "lidar": 0.63,
+    "camera": 0.55,
+    "imu": 0.62,
+    "depth": 0.5,
+    "noise": 0.2,
+    "dropout": 0.3,
+    "severity": 0.62
+  },
+  "partial_blackout_recovery": {
+    "lidar": 0.42,
+    "camera": 0.38,
+    "imu": 0.72,
+    "depth": 0.37,
+    "noise": 0.24,
+    "dropout": 0.42,
+    "severity": 0.74
+  }
+}

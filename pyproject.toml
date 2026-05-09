@@ -1,0 +1,9 @@
+[project]
+name = "autotwinr"
+version = "1.0.0"
+description = "Autonomous robotics digital twin for navigation, sensor degradation, and recovery testing"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

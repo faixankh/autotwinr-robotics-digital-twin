@@ -1,0 +1,8 @@
+planner,success_rate,mean_efficiency,collision_rate,confidence
+astar,0.606,0.8232,0.368,0.6972
+dijkstra,0.604,0.8149,0.366,0.6947
+rrt_star,0.618,0.8175,0.416,0.693
+risk_aware_astar,0.72,0.8279,0.31,0.7132
+dstar_lite_proxy,0.708,0.8312,0.254,0.7224
+hybrid_rrt_astar,0.732,0.8301,0.268,0.7238
+mpc_recovery_planner,0.758,0.8349,0.238,0.7319

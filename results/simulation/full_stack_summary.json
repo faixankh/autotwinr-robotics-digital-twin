@@ -1,0 +1,15 @@
+{
+  "missions": 3500,
+  "scenarios": 10,
+  "planners": 7,
+  "conditions": 10,
+  "success_rate": 0.678,
+  "collision_rate_per_mission": 0.3171,
+  "mean_path_efficiency": 0.8257,
+  "mean_autonomy_confidence": 0.7109,
+  "p95_localization_error_m": 2.9843,
+  "near_miss_rate": 0.4511,
+  "mean_compute_latency_ms": 42.4007,
+  "release_decision": "lab-validation-required",
+  "deterministic_seed": 20260510
+}

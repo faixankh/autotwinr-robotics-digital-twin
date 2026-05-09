@@ -1,0 +1,98 @@
+[
+  {
+    "name": "warehouse_crossdock",
+    "width": 70,
+    "height": 48,
+    "start": [
+      3,
+      3
+    ],
+    "goal": [
+      65,
+      42
+    ],
+    "obstacle_density": 0.115,
+    "corridor_bias": 0.35,
+    "dynamic_obstacles": 10
+  },
+  {
+    "name": "hospital_corridor",
+    "width": 72,
+    "height": 38,
+    "start": [
+      4,
+      18
+    ],
+    "goal": [
+      68,
+      18
+    ],
+    "obstacle_density": 0.095,
+    "corridor_bias": 0.75,
+    "dynamic_obstacles": 8
+  },
+  {
+    "name": "disaster_response_maze",
+    "width": 64,
+    "height": 54,
+    "start": [
+      2,
+      2
+    ],
+    "goal": [
+      59,
+      50
+    ],
+    "obstacle_density": 0.155,
+    "corridor_bias": 0.2,
+    "dynamic_obstacles": 14
+  },
+  {
+    "name": "factory_floor",
+    "width": 76,
+    "height": 50,
+    "start": [
+      5,
+      45
+    ],
+    "goal": [
+      70,
+      6
+    ],
+    "obstacle_density": 0.135,
+    "corridor_bias": 0.45,
+    "dynamic_obstacles": 12
+  },
+  {
+    "name": "parking_structure",
+    "width": 80,
+    "height": 44,
+    "start": [
+      4,
+      38
+    ],
+    "goal": [
+      73,
+      5
+    ],
+    "obstacle_density": 0.12,
+    "corridor_bias": 0.55,
+    "dynamic_obstacles": 9
+  },
+  {
+    "name": "campus_delivery",
+    "width": 84,
+    "height": 58,
+    "start": [
+      4,
+      5
+    ],
+    "goal": [
+      79,
+      53
+    ],
+    "obstacle_density": 0.09,
+    "corridor_bias": 0.4,
+    "dynamic_obstacles": 16
+  }
+]

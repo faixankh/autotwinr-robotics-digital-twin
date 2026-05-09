@@ -1,0 +1,19 @@
+scenarios:
+  - name: warehouse_crossdock
+    map_size: [70, 48]
+    sensors: [lidar, camera, imu, depth]
+  - name: hospital_corridor
+    map_size: [72, 38]
+    sensors: [lidar, camera, imu, depth]
+  - name: disaster_response_maze
+    map_size: [64, 54]
+    sensors: [lidar, camera, imu, depth]
+planners: [astar, dijkstra, rrt_star]
+degradation_profiles:
+  - nominal
+  - lidar_dropout
+  - camera_blur_low_light
+  - imu_bias_drift
+  - depth_noise
+  - multi_sensor_stress
+  - partial_blackout_recovery

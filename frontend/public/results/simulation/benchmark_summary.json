@@ -1,0 +1,17 @@
+{
+  "missions": 180,
+  "scenarios": 6,
+  "conditions": 7,
+  "planners": [
+    "astar",
+    "dijkstra",
+    "rrt_star"
+  ],
+  "success_rate": 0.8611,
+  "mean_path_efficiency": 0.8165,
+  "mean_confidence": 0.6471,
+  "collision_rate_per_mission": 0.3778,
+  "mean_recovery_events": 3.5389,
+  "release_decision": "approved-for-shadow-autonomy-evaluation",
+  "evidence_note": "Deterministic synthetic robotics digital-twin benchmark; not a physical robot deployment claim."
+}

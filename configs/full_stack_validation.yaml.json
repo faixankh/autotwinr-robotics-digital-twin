@@ -1,0 +1,43 @@
+{
+  "benchmark": "AutoTwin-R full-stack autonomy validation",
+  "seed": 20260510,
+  "scenarios": [
+    "warehouse_crossdock",
+    "hospital_corridor",
+    "disaster_response_maze",
+    "smart_factory_floor",
+    "underground_parking",
+    "airport_service_corridor",
+    "retail_aisle_navigation",
+    "campus_delivery_loop",
+    "construction_site_grid",
+    "tunnel_inspection_route"
+  ],
+  "planners": [
+    "astar",
+    "dijkstra",
+    "rrt_star",
+    "risk_aware_astar",
+    "dstar_lite_proxy",
+    "hybrid_rrt_astar",
+    "mpc_recovery_planner"
+  ],
+  "sensor_degradation": [
+    "nominal",
+    "lidar_dropout_25",
+    "lidar_dropout_50",
+    "camera_occlusion",
+    "imu_bias_drift",
+    "depth_speckle_noise",
+    "dynamic_obstacle_surge",
+    "slam_loop_closure_loss",
+    "multi_sensor_stress",
+    "partial_blackout_recovery"
+  ],
+  "release_gate": {
+    "success_rate_min": 0.86,
+    "collision_rate_max": 0.25,
+    "confidence_min": 0.62,
+    "p95_localization_error_max_m": 2.2
+  }
+}

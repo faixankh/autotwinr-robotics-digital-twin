@@ -1,0 +1,51 @@
+[
+  {
+    "planner": "astar",
+    "success_rate": 0.606,
+    "mean_efficiency": 0.8232,
+    "collision_rate": 0.368,
+    "confidence": 0.6972
+  },
+  {
+    "planner": "dijkstra",
+    "success_rate": 0.604,
+    "mean_efficiency": 0.8149,
+    "collision_rate": 0.366,
+    "confidence": 0.6947
+  },
+  {
+    "planner": "rrt_star",
+    "success_rate": 0.618,
+    "mean_efficiency": 0.8175,
+    "collision_rate": 0.416,
+    "confidence": 0.693
+  },
+  {
+    "planner": "risk_aware_astar",
+    "success_rate": 0.72,
+    "mean_efficiency": 0.8279,
+    "collision_rate": 0.31,
+    "confidence": 0.7132
+  },
+  {
+    "planner": "dstar_lite_proxy",
+    "success_rate": 0.708,
+    "mean_efficiency": 0.8312,
+    "collision_rate": 0.254,
+    "confidence": 0.7224
+  },
+  {
+    "planner": "hybrid_rrt_astar",
+    "success_rate": 0.732,
+    "mean_efficiency": 0.8301,
+    "collision_rate": 0.268,
+    "confidence": 0.7238
+  },
+  {
+    "planner": "mpc_recovery_planner",
+    "success_rate": 0.758,
+    "mean_efficiency": 0.8349,
+    "collision_rate": 0.238,
+    "confidence": 0.7319
+  }
+]
